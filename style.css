@@ -1,0 +1,156 @@
+.all{
+    background: #ff4500 ;
+    color:  white;
+    text-align: left;
+    padding: 2000px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin: 0px;
+    padding:  10px;
+    display: flex;
+    gap: 1500px;
+    text-spacing-trim: 2000px;
+    text-decoration: underline;
+
+}
+.header{
+    color: black;
+    text-decoration: dashed;
+    text-shadow: rgb(15, 15, 15);
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:x-large;
+    padding-left: 15px;
+    padding-right: 1000px;
+    margin: 40px;
+}
+.learnmore{
+   background-color: #ff4500;
+   padding: 0px;
+   padding-left: 20px;
+   padding-right: 290px;
+   padding-bottom: 0px;
+   padding-top: 0px;
+   margin: 0px;
+   margin-left: 200px;
+   margin-right:1200px;
+   border-radius: 40px;
+   color: white;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+   font-size: 60px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  text-decoration-line: underline;
+
+}
+.mediaman{
+    width: 900px;
+    height: 00px;
+    padding-right:550px;
+    margin-top: 00px;
+    padding-top: 200px;
+    width: 300px;
+    height: auto;
+    top: 0px;
+    right: 0px;
+    position: absolute;
+}
+.h1{ text-align: center;
+   
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   height: 10vh;
+
+}
+Sure! Here's how to arrange each card in a grid layout instead of using flex:
+
+---
+
+✅ 1. HTML (same as before):
+
+html
+<h1>CARDS COLLECTIONS</h1>
+
+<div class="card-grid">
+
+  <div class="card">
+    <img src="media/display.jpg" alt="display image">
+    <p>This is our display image</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="media/display2.jpg" alt="first display image">
+    <p>Our first display image</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="media/pexels-jopwell-2422286.jpg" alt="second display image">
+    <p>Our second display image</p>
+    <button>Add to Cart</button>
+  </div>
+
+</div>
+
+
+---
+
+✅ 2. CSS (grid layout style):
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  justify-items: center;
+}
+
+card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card {
+  width: 250px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.card button {
+  background-color: #ff4500;
+  color: white;
+  border: none;
+  padding: 8px;
+  margin-top: 10px;
+}
+border-radius: 4px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background-color: #cc3700;
+}
+
+
+  .card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;}
+
+
